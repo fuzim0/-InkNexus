@@ -1,3 +1,4 @@
+【注：软件还处在极不完善的阶段】
 [README.md](https://github.com/user-attachments/files/36813749/README.md)
 # Ink Nexus · 墨枢
 
